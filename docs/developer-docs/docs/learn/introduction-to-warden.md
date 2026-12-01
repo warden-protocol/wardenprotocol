@@ -4,6 +4,10 @@ sidebar_position: 1
 
 # Introduction to Warden
 
+:::tip
+Warden Token Terminal finds, checks and trades tokens on Solana, Base, BNB Chain, Robinhood Chain and Arc: [wardenprotocol.org/token-terminal](https://wardenprotocol.org/token-terminal). Warden MCP lets your AI agent do the same, inside limits you set: [wardenprotocol.org/mcp](https://wardenprotocol.org/mcp).
+:::
+
 ## Warden Protocol
 
 **Warden Protocol** is the full-stack framework powering the **AI Agent** economy. It includes the logic, standards, and tools that enable Agent creation, distribution, monetization, and governance.

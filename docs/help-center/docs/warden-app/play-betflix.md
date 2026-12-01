@@ -1,8 +1,15 @@
 ﻿---
 sidebar_position: 8
+description: "Betflix was a swipe-to-predict game in the Warden App. Today you trade any token in Warden Token Terminal, or let your AI agent trade with Warden MCP."
 ---
 
 # Play Betflix
+
+:::note
+This page covers an earlier Warden product.
+
+**Warden today.** [Warden Token Terminal](https://wardenprotocol.org/token-terminal) finds, checks and trades tokens on Solana, Base, BNB Chain, Robinhood Chain and Arc. [Warden MCP](https://wardenprotocol.org/mcp) lets your AI agent do the same, inside limits you set.
+:::
 
 ## Overview
 

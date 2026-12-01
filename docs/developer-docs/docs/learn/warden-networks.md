@@ -4,6 +4,10 @@ sidebar_position: 5
 
 # Warden networks
 
+:::tip
+Warden Token Terminal finds, checks and trades tokens on Solana, Base, BNB Chain, Robinhood Chain and Arc: [wardenprotocol.org/token-terminal](https://wardenprotocol.org/token-terminal). Warden MCP lets your AI agent do the same, inside limits you set: [wardenprotocol.org/mcp](https://wardenprotocol.org/mcp).
+:::
+
 ## Overview
 
 In this section, you'll find an overview of the available **Warden networks**.

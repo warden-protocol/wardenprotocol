@@ -1,5 +1,8 @@
 ---
 sidebar_position: 6
+title: "WARD Incentives"
+sidebar_label: "Incentives"
+description: "The three WARD incentive programs planned for the Warden ecosystem: community growth, developers who build on Warden, and R&D for the protocol."
 ---
 
 # Incentives

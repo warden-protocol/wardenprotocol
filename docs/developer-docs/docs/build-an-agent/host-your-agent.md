@@ -1,5 +1,6 @@
 ﻿---
 sidebar_position: 4
+description: "Host your Warden Code agent with any provider: set the public URL, push the code to GitHub, add environment variables, deploy and verify it."
 ---
 
 import Tabs from '@theme/Tabs';

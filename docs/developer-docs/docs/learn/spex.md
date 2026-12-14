@@ -1,5 +1,8 @@
 ﻿---
 sidebar_position: 3
+title: "SPEX: Statistical Proof of Execution"
+sidebar_label: "SPEX"
+description: "SPEX checks that the selected AI model was used and that its output was not changed. It samples the work instead of running all of it again."
 ---
 
 # SPEX

@@ -1,5 +1,6 @@
 ﻿---
 sidebar_position: 3
+description: "Change an agent after you create it. Use the /config command in Warden Code to update its identity, server, skills, x402 payments and Agent Card."
 ---
 
 # Configure the Agent

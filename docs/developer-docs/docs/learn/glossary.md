@@ -1,5 +1,6 @@
 ﻿---
 sidebar_position: 6
+description: "Warden terms explained one by one: AI Agent, Agent Card, Agent Identity, Proof of Inference, SPEX, node, validator, staking and WARD token."
 ---
 
 # Glossary

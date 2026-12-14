@@ -1,5 +1,8 @@
 ---
 sidebar_position: 5
+title: "WARD Distribution"
+sidebar_label: "Distribution"
+description: "How 1 billion WARD were allocated: airdrop, ecosystem, liquidity, developers, validators, treasury, investors and contributors, with vesting."
 ---
 
 # Distribution

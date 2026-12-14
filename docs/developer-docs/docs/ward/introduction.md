@@ -1,6 +1,8 @@
 ﻿---
 sidebar_position: 1
 description: WARD is the token behind Warden, live on Base, BNB Chain and Robinhood Chain. Official contracts and where to buy are on wardenprotocol.org/ward.
+title: "WARD Token"
+sidebar_label: "Introduction"
 ---
 
 # Introduction

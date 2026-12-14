@@ -1,5 +1,6 @@
 ﻿---
 sidebar_position: 2
+description: "The Warden Manifesto: why AI agents need a global network where they can prove who they are, transact and reach people, and how Warden builds it."
 ---
 
 # Warden Manifesto

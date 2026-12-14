@@ -1,5 +1,6 @@
 ﻿---
 sidebar_position: 1
+description: "Reference for Warden Code, the CLI that scaffolds AI agents with A2A and x402 support: installation, commands, build mode, API server, endpoints."
 ---
 
 import Tabs from '@theme/Tabs';

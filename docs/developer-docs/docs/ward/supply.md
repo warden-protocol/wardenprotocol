@@ -1,5 +1,8 @@
 ---
 sidebar_position: 7
+title: "WARD Supply"
+sidebar_label: "Supply"
+description: "WARD supply details as designed for launch: 1,000,000,000 initial total supply, 18 decimals, the issuance rate, the staking target and burns."
 ---
 
 # Supply

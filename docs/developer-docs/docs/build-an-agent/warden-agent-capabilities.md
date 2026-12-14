@@ -1,5 +1,6 @@
 ﻿---
 sidebar_position: 2
+description: "What every agent made with Warden Code supports: x402 payments, ERC-8004 identity, the A2A protocol, the LangGraph Agent Server API and a chat UI."
 ---
 
 # Warden Agent capabilities

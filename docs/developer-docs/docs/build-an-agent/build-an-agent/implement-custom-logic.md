@@ -1,5 +1,6 @@
 ﻿---
 sidebar_position: 4
+description: "Add custom logic to your Warden Code agent in two ways: ask the AI assistant in build mode from the CLI, or edit the agent's code yourself."
 ---
 
 # Implement custom logic

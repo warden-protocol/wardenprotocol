@@ -5,7 +5,8 @@
   "collapsed": false,
   "link": {
     "type": "generated-index",
-    "title": "Build an Agent with Warden Code"
+    "title": "Build an Agent with Warden Code",
+    "description": "Guides for building an AI agent with Warden Code, in order: technical requirements, setup, configuration, custom logic and local testing."
   },
   "customProps": {}
 }

@@ -2,7 +2,7 @@
 sidebar_position: 8
 pagination_next: null
 title: MiCAR White Paper
-description: WARD Token MiCAR White Paper, drawn up in accordance with Regulation (EU) 2023/1114.
+description: "WARD Token MiCAR White Paper, Version 1.1 (October 2026), in accordance with Regulation (EU) 2023/1114. It replaces Version 1.0 from June 2026."
 ---
 
 # MiCAR White Paper

@@ -1,5 +1,8 @@
 ﻿---
 sidebar_position: 3
+title: "WARD Airdrop Stages"
+sidebar_label: "Airdrop stages"
+description: "The two stages of the WARD airdrop: a first snapshot for testnet participants and WARP holders, then the Pre-TGE campaign, which is complete."
 ---
 
 # Airdrop stages

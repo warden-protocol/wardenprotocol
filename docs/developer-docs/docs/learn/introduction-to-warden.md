@@ -1,5 +1,6 @@
 ﻿---
 sidebar_position: 1
+description: "Introduction to Warden Protocol and its idea of a global network for AI agents. For today's products, see Warden Token Terminal and Warden MCP."
 ---
 
 # Introduction to Warden

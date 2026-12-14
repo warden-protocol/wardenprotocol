@@ -1,5 +1,6 @@
 ﻿---
 sidebar_position: 5
+description: "Run your Warden Code agent on your own machine, then test it through the built-in chat UI, the CLI or the API, and check its A2A Agent Card."
 ---
 
 import Tabs from '@theme/Tabs';

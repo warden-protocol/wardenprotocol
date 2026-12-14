@@ -1,7 +1,7 @@
 ---
 sidebar_position: 10
 title: Stake $WARD
-description: Stake WARD in the Staked WARD vault on Base and earn rewards, from Base, BNB Chain or Robinhood Chain.
+description: "Stake WARD held on Base, BNB Chain or Robinhood Chain in the Staked WARD vault on Base. You get sWARD, and rewards are added automatically."
 ---
 
 # Stake $WARD

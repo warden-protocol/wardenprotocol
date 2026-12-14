@@ -1,5 +1,6 @@
 ﻿---
 sidebar_position: 2
+description: "Create your first AI agent with the Warden Code CLI: install it with npm, pick a template, add skills and x402 payments, then test it locally."
 ---
 # Create a new Agent
 

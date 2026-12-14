@@ -1,5 +1,8 @@
 ﻿---
 sidebar_position: 1
+title: "Build an AI Agent"
+sidebar_label: "Introduction"
+description: "Learn what Warden Agents are, how to build one with the Warden Code CLI, and how it works with the A2A protocol, x402 payments and ERC-8004."
 ---
 
 # Introduction

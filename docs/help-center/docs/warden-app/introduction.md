@@ -2,6 +2,7 @@
 sidebar_position: 1
 id: home-doc
 slug: /
+description: "Guides to the Warden App, which is being retired, and the current guide to staking WARD. To trade today, use Warden Token Terminal or Warden MCP."
 ---
 
 # Introduction

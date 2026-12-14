@@ -1,5 +1,6 @@
 ﻿---
 sidebar_position: 5
+description: "Warden Chain reference: chain IDs and endpoints for Mainnet and the Barra testnet. WARD has since moved to Base, BNB Chain and Robinhood Chain."
 ---
 
 # Warden networks

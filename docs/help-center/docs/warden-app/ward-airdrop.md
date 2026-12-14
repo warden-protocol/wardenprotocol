@@ -1,163 +1,107 @@
 ---
 sidebar_position: 11
+description: "History of the $WARD airdrop: registration and claims are closed. See who was eligible, how it was distributed, and where WARD lives today."
 ---
 
 # $WARD airdrop
 
-:::important
-**Registration for the airdrop is now closed. If you're eligible, you can claim your $WARD or will receive it automatically.**
-
-For those who registered but didn't meet the final [eligibility](#eligibility--distribution) threshold: the [registration fee](fees#airdrop-registration-fee) refunds will be processed in stablecoins to your Warden account over the coming weeks.
-:::
-
-:::warning
-Make sure that you access the Airdrop Claim Portal through [Warden](https://app.wardenprotocol.org) or directly on [https://airdrop.wardenprotocol.org](https://airdrop.wardenprotocol.org). Do not click any external or social links. 
+:::info
+**The $WARD airdrop is closed.** Registration has ended and claims are closed. There is nothing left to do on this page. It stays online as a record of how the airdrop worked.
 :::
 
 ## Overview
 
-[$WARD](https://docs.wardenprotocol.org/ward/introduction), the token powering our Agentic economy, is now live and available for trading. 
+The airdrop was meant to reward real users and contributors with [$WARD](https://docs.wardenprotocol.org/ward/introduction). Users registered in the Warden App, and the [eligibility criteria](#eligibility--distribution) below decided who qualified. Registration alone did not guarantee a reward.
 
-Registration for the **$WARD airdrop** has ended. Registered users who are eligible can either [claim their $WARD](#claim-ward-on-warden) or receive it [automatically](#receive-ward-automatically). To find out whether you need to claim your reward or not, see [Eligibility & distribution](#eligibility--distribution).
+There were two distribution types:
 
-Your airdrop will be available on [Warden Protocol](https://docs.wardenprotocol.org/learn/introduction-to-warden).
+- **Claim-based**: eligible users claimed their $WARD themselves with their Warden account. These claims are closed.
+- **Automatic**: no claim was needed. The $WARD was meant to go directly to the user's Warden account, or through Wallchain for Wallchain Quacks holders.
 
-:::important Important notes
-- All registration happened in [Warden](https://app.wardenprotocol.org), and claiming is available on the [Airdrop Claim Portal](https://airdrop.wardenprotocol.org). We'll **never** ask you to connect your wallet to any third-party website.
-- To claim $WARD, you must have an active [Warden account](manage-your-wallets#main-account).
-- Users who are not registered cannot participate in the claiming phase.
-- Registration did not guarantee rewards. Only [eligible users](#eligibility--distribution) can claim $WARD.
-:::
+## Where $WARD is today
 
-## Claim $WARD on Warden
+The airdrop took place on Warden Chain. $WARD has since moved to **Base**, **BNB Chain** and **Robinhood Chain**, and that migration is complete.
 
-To find out whether you need to claim your reward or not, see [Eligibility & distribution](#eligibility--distribution). This is how **claim-based distribution** works:
+- Balances moved 1:1 and automatically. There is nothing to claim.
+- $WARD held on Warden Chain arrived on Base, at the same `0x` address. This applied to addresses with at least 1 $WARD at the snapshot.
+- Warden has no claim site, and will never ask you to connect your wallet to one.
 
-- You can choose when to claim. This is a one-time opportunity.
-- The longer you wait, the larger your claim amount is.
-- You'll reach the maximum allocation **after 6 months**.
-- Claiming later also increases your Allocation Power, giving you priority access to future airdrops and priority positioning on the upcoming Agent Launchpad.
-
-You can claim your $WARD in the **Airdrop Claim Portal**:
-
-:::important
-Before you proceed, make sure you understand how claim-based distribution works. You may choose to claim later and earn more.
-:::
-
-1. In [Warden](https://app.wardenprotocol.org), click the **Airdrop** icon at the top-right. You'll be redirected to the portal. Alternatively, you can access it directly: 👉 [https://airdrop.wardenprotocol.org](https://airdrop.wardenprotocol.org)
-2. Click **Claim Rewards**.
-3. Connect your [Warden account](manage-your-wallets#main-account). Use the same credentials with which you log in to Warden.
-4. Click **Continue**. This option is displayed only if you're eligible.
-5. Click **Claim** and confirm.
-6. Review and accept the terms.
-7. Wait for the claim. Once complete, you'll see a success message.
-
-Once you claim your $WARD, the following happens:
-- Your reward is locked.
-- Any unclaimed remainder is returned to the Public Goods pool, fueling future community campaigns and rewards.
-- You can [stake your $WARD](stake-ward).
-
-:::warning
-Make sure that you access the Airdrop Claim Portal through [Warden](https://app.wardenprotocol.org) or directly on [https://airdrop.wardenprotocol.org](https://airdrop.wardenprotocol.org). Do not click any external or social links. 
-:::
-
-![Access the Airdrop Claim Portal in Warden](../../static/img/warden-app/airdrop-1.png)
-![Open the Airdrop Claim Portal](../../static/img/warden-app/airdrop-2.png)
-![Connect your Warden account in the Airdrop Claim Portal](../../static/img/warden-app/airdrop-3.png)
-![Initiate claiming in the Airdrop Claim Portal](../../static/img/warden-app/airdrop-4.png)
-![The success message in the Airdrop Claim Portal](../../static/img/warden-app/airdrop-5.png)
-
-## Receive $WARD automatically
-
-To find out whether you need to claim your reward or not, see [Eligibility & distribution](#eligibility--distribution).
-
-If you're eligible for **automatic distribution**, you'll receive your full allocations directly to your [Warden account](manage-your-wallets#main-account) during the first week after trading opens. We'll announce the exact timing via our official channels.
-
-After getting your $WARD, you can [stake it](stake-ward).
-
+For the official contract addresses and all details, see [WARD migration](https://docs.wardenprotocol.org/ward/migration). To stake your $WARD, see [Stake $WARD](stake-ward).
 
 ## Eligibility & distribution
 
-This section describes the **eligibility criteria** and **distribution type**, depending on the user type.
+This section lists the **eligibility criteria** and the **distribution type** for each group of users. One user could be eligible for several campaigns at once.
 
-Eligibility criteria included airdrop registration and preparatory steps in your Warden account. These steps were required before registration closed, and new users **can no longer register**.
-
-:::tip
-You may be eligible for multiple campaigns at once.
-:::
-
-:::important
-For those who registered but didn't meet the final eligibility threshold: the [registration fee](fees#airdrop-registration-fee) refunds will be processed in stablecoins to your Warden account over the coming weeks.
-:::
+All steps had to be completed before registration closed. Users who registered paid a [registration fee](fees#airdrop-registration-fee). During the airdrop, Warden announced refunds of this fee in stablecoins for users who registered but did not meet the final criteria.
 
 ### Warden users
 
-- **Eligibility criteria**: Registration (no additional action required).
-- **Distribution mechanism**: [claim-based](#claim-ward-on-warden).
+- **Eligibility criteria**: Registered for the airdrop (no other step was needed).
+- **Distribution type**: claim-based (closed).
 
 ### Kaito yappers
 
 - **Eligibility criteria**:
-  - Participate in the Kaito Pre-TGE campaign
-  - Link your X account to your Warden account
-  - Register for the airdrop
-- **Distribution mechanism**: [claim-based](#claim-ward-on-warden).
+  - Took part in the Kaito Pre-TGE campaign
+  - Linked their X account to their Warden account
+  - Registered for the airdrop
+- **Distribution type**: claim-based (closed).
 
 :::note
-We tracked the mindshare you had generated during the Kaito Pre-TGE campaign.
+We tracked the mindshare each user generated during the Kaito Pre-TGE campaign.
 :::
 
 ### WARP holders & stakers
 
 - **Eligibility criteria**:
-  - Hold **WARP** or **staked WARP** on [YieldWard](https://yieldward.com)
-  - Link your wallets containing these assets to your Warden account
-  - Register for the airdrop
-- **Distribution mechanism**: [automatic](#receive-ward-automatically).
+  - Held **WARP** or **staked WARP** on [YieldWard](https://yieldward.com)
+  - Linked the wallets with these assets to their Warden account
+  - Registered for the airdrop
+- **Distribution type**: automatic.
 
 ### OPEN OG holders & stakers
 
 - **Eligibility criteria**:
-  - Hold the minimum required amount of **LVVA** or **staked LVVA** 
-  - Hold the unique NFT on **Base**, owned by the same wallet address that held LVVA
-  - Link your wallet containing these assets to your Warden account
-  - Register for the airdrop
-- **Distribution mechanism**: [automatic](#receive-ward-automatically).
+  - Held the minimum required amount of **LVVA** or **staked LVVA**
+  - Held the unique NFT on **Base**, owned by the same wallet address that held LVVA
+  - Linked the wallet with these assets to their Warden account
+  - Registered for the airdrop
+- **Distribution type**: automatic.
 
 ### Pre-Early Subscription NFT holders
 
 - **Eligibility criteria**:
-  - Hold a valid [Pre-Early Subscription NFT](https://opensea.io/0xb48d6c39283777c9cf56c5327238688e4081cf1f/created) on **Base** ([Basic](https://opensea.io/collection/warden-pre-early-basic/overview), [Pro](https://opensea.io/collection/warden-pre-early-pro/overview), [Premium](https://opensea.io/collection/warden-pre-early-premium/overview), or [Infinite](https://opensea.io/collection/warden-pre-early-infinite/overview))
-  - Hold the NFT in a wallet you controlled
-  - Link that wallet to your Warden account before registration 
-  - Register for the airdrop
-- **Distribution mechanism**: [claim-based](#claim-ward-on-warden).  
+  - Held a valid [Pre-Early Subscription NFT](https://opensea.io/0xb48d6c39283777c9cf56c5327238688e4081cf1f/created) on **Base** ([Basic](https://opensea.io/collection/warden-pre-early-basic/overview), [Pro](https://opensea.io/collection/warden-pre-early-pro/overview), [Premium](https://opensea.io/collection/warden-pre-early-premium/overview), or [Infinite](https://opensea.io/collection/warden-pre-early-infinite/overview))
+  - Held the NFT in a wallet they controlled
+  - Linked that wallet to their Warden account before registration
+  - Registered for the airdrop
+- **Distribution type**: claim-based (closed).
 
 :::note
-When you claim your reward, your Pre-Early status, tier, and benefits are automatically detected based on the linked wallet.
-::: 
+The Pre-Early status, tier, and benefits were detected automatically from the linked wallet.
+:::
 
 ### Ambassadors
 
 - **Eligibility criteria**:
-  - Link your X and Discord accounts
-  - Register for the airdrop
-- **Distribution mechanism**: [claim-based](#claim-ward-on-warden).
+  - Linked their X and Discord accounts
+  - Registered for the airdrop
+- **Distribution type**: claim-based (closed).
 
 ### Wallchain Quacks holders
 
 - **Eligibility criteria**:
-  - Hold **Wallchain Quacks**.
-  - Link your X account to your Warden account
-- **Distribution mechanism**: [automatic](#receive-ward-automatically) (through [Wallchain](https://www.wallchain.xyz)).
+  - Held **Wallchain Quacks**
+  - Linked their X account to their Warden account
+- **Distribution type**: automatic (through [Wallchain](https://www.wallchain.xyz)).
 
 :::note
-In this case, registration for the airdrop wasn't required.
+For this group, registration for the airdrop wasn't required.
 :::
 
-## Other ways to get $WARD
+## How to get $WARD today
 
-Besides the airdrop, you can **buy $WARD** using **external wallets**, outside of Warden.
+You can **buy $WARD** using **external wallets**. Official contracts and places to buy are listed on the [WARD page](https://wardenprotocol.org/ward).
 
 Buying $WARD from CEXs & DEXs **does not require a Warden account**. You manage purchased $WARD entirely through your external wallet.
 

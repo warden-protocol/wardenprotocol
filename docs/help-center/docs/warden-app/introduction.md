@@ -7,15 +7,17 @@ description: "Guides to the Warden App, which is being retired, and the current 
 
 # Introduction
 
+:::info
+The Warden App is being retired. To trade today, use [Warden Token Terminal](https://wardenprotocol.org/token-terminal), or connect your AI agent with [Warden MCP](https://wardenprotocol.org/mcp). The help articles for the app stay available on this site.
+
+To stake $WARD, follow the [staking guide](warden-app/stake-ward).
+:::
+
 ## Overview
 
-Try the app: 👉 [Warden](https://app.wardenprotocol.org)
-
-**Warden** is your **Agentic Wallet**, built on [Warden Protocol](https://docs.wardenprotocol.org). It lets you interact with **AI Agents** to perform tasks across both Web2 and Web3 ecosystems.
+The **Warden App** is an **Agentic Wallet**, built on [Warden Protocol](https://docs.wardenprotocol.org). It lets you interact with **AI Agents** to perform tasks across both Web2 and Web3 ecosystems.
 
 With seamless Web3 integration and a focus on privacy, decentralization, and accessibility, the app offers a smooth, user-friendly experience.
-
-Whether you're a seasoned pro, a meme coin trader, or just getting started—Warden will simplify your crypto journey.
 
 ## Key components
 
@@ -30,7 +32,7 @@ These components work together to create a powerful tool for you to navigate the
 
 ## Main features
 
-Within Warden, you can do the following:
+These guides cover the Warden App, plus staking $WARD:
 
 1. [Use the AI chat](warden-app/use-the-chat)
 2. [Explore AI Agents](warden-app/explore-ai-agents)
@@ -45,7 +47,7 @@ Within Warden, you can do the following:
 
 ## Supported networks
 
-Currently, Warden supports the following networks:
+The Warden App supports the following networks:
 
 - **[Warden Protocol](https://docs.wardenprotocol.org/learn/introduction-to-warden)**
 - **Ethereum**
@@ -53,9 +55,3 @@ Currently, Warden supports the following networks:
 - **Base**
 - **BNB Smart Chain (BSC)**
 - **Arbitrum**
-
-More chains are coming soon—stay tuned!
-
-:::tip
-To start transacting on a chain, [fund your wallet](warden-app/manage-your-wallets#deposit) with its native coin—for example, **SOL on Solana**. Then you can receive other tokens available on the network.
-:::

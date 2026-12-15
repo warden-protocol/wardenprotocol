@@ -22,8 +22,8 @@ There were two distribution types:
 
 The airdrop took place on Warden Chain. $WARD has since moved to **Base**, **BNB Chain** and **Robinhood Chain**, and that migration is complete.
 
-- Balances moved 1:1 and automatically. There is nothing to claim.
-- $WARD held on Warden Chain arrived on Base, at the same `0x` address. This applied to addresses with at least 1 $WARD at the snapshot.
+- Balances moved 1:1 and automatically, on every chain, for addresses holding at least 1 $WARD at the snapshot. There is nothing to claim.
+- $WARD held on Warden Chain arrived on Base, at the same `0x` address.
 - Warden has no claim site, and will never ask you to connect your wallet to one.
 
 For the official contract addresses and all details, see [WARD migration](https://docs.wardenprotocol.org/ward/migration). To stake your $WARD, see [Stake $WARD](stake-ward).

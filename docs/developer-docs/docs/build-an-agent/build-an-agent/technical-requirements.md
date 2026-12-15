@@ -1,6 +1,6 @@
 ﻿---
 sidebar_position: 1
-description: "What you need before you build an AI agent with Warden Code: the tools, your own hosting, a public URL and an Agent API key. No custom API needed."
+description: "What you need to build an AI agent with Warden Code (the tools), and to publish it: your own hosting, a public URL and an Agent API key. No custom API needed."
 ---
 
 # Technical requirements

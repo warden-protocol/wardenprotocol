@@ -27,4 +27,4 @@ Claims for this campaign are closed.
 
 ## Where $WARD is today
 
-$WARD has moved from Warden Chain to **Base**, **BNB Chain** and **Robinhood Chain**. Balances moved 1:1 and automatically, so there is nothing to claim. $WARD held on Warden Chain arrived on Base, at the same `0x` address, for addresses with at least 1 $WARD at the snapshot. See [WARD migration](/ward/migration).
+$WARD has moved from Warden Chain to **Base**, **BNB Chain** and **Robinhood Chain**. Balances moved 1:1 and automatically, on every chain, for addresses holding at least 1 $WARD at the snapshot, so there is nothing to claim. $WARD held on Warden Chain arrived on Base, at the same `0x` address. See [WARD migration](/ward/migration).

@@ -31,10 +31,18 @@ First, sign in to [Warden](https://app.wardenprotocol.org/home) and [fund your a
 - At least **1 USDC on Base** to pay the registration fee
 - **ETH on Base** to pay the gas fee
 
+:::tip Have USDC on another network?
+Your [developer account](#manage-your-account) in Warden Studio shows only USDC on Base. Check the account and network before depositing again.
+
+If you're moving USDC from another network, check the **minimum received on Base**. For example, you can [preview an Arbitrum to Base USDC quote on Bitpont](https://www.bitpont.com/bridge/arbitrum/usdc/base/usdc/). This optional third-party service may charge fees. Sending exactly 1 USDC can leave you short of the registration fee.
+
+Wait for the funds to arrive. You still need ETH on Base for gas.
+:::
+
 Then take the following steps in Warden Studio:
 
 1. Log in using your Warden account credentials: 👉 [Warden Studio](https://studio.wardenprotocol.org)  
-2. Your developer account will automatically connect to your Warden account. Click the wallet icon at the top right and make sure there is at least **1 USDC**.
+2. Your developer account will automatically connect to your Warden account. Click the wallet icon at the top right and make sure there is at least **1 USDC on Base**.
 3. In the left menu, open the **Agents** section.
 4. Click **Register**.
 5. Provide the required details:
